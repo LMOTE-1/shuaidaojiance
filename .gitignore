@@ -1,0 +1,38 @@
+# Build output
+build/
+Build/
+Debug/
+Release/
+cmake-build-*/
+
+# CMake cache
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+
+# Object / dependency files
+*.o
+*.obj
+*.d
+*.su
+*.lst
+
+# Binary output
+*.elf
+*.bin
+*.hex
+*.map
+*.axf
+
+# IDE / editor
+.vscode/
+.settings/
+.idea/
+*.launch
+
+# OS files
+.DS_Store
+Thumbs.db
